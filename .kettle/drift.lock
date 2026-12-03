@@ -3,8 +3,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        85,
-        234
+        105,
+        254
       ]
     }
   ],
@@ -12,8 +12,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        174,
-        216
+        194,
+        236
       ]
     }
   ],
@@ -21,9 +21,9 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        103,
-        156,
-        276
+        123,
+        176,
+        296
       ]
     }
   ],
@@ -31,8 +31,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        125,
-        195
+        145,
+        215
       ]
     }
   ],
@@ -40,8 +40,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        89,
-        141
+        109,
+        161
       ]
     }
   ],
@@ -49,9 +49,9 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        104,
-        157,
-        277
+        124,
+        177,
+        297
       ]
     }
   ],
@@ -59,8 +59,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        108,
-        142
+        128,
+        162
       ]
     }
   ],
@@ -68,9 +68,9 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        68,
-        143,
-        161
+        88,
+        163,
+        181
       ]
     }
   ],
@@ -78,17 +78,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        109,
-        179
-      ]
-    }
-  ],
-  "- ruby: \"ruby\"\nappraisal: \"current\"": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        41,
-        47
+        129,
+        199
       ]
     }
   ],
@@ -101,30 +92,21 @@
       ]
     }
   ],
-  "exec_cmd: \"kettle-test\"\nrubygems: latest": [
-    {
-      "file": ".github/workflows/current.yml",
-      "lines": [
-        44,
-        50
-      ]
-    }
-  ],
   "out != \"\" { print > out }\n' \"$bundle\"": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        95,
-        124
+        90,
+        119
       ]
     }
   ],
   "subject=\"$(openssl x509 -in \"$file\" -noout -subject 2>/dev/null || true)\"\nif [ -n \"$subject\" ] && matches \"$subject\"; then": [
     {
-      "file": ".github/workflows/current.yml",
+      "file": ".github/workflows/platforms.yml",
       "lines": [
-        103,
-        127
+        98,
+        122
       ]
     }
   ]
