@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.26] - 2026-12-03
+
+- TAG: [v0.1.26][0.1.26t]
+- COVERAGE: 100.00% -- 149/149 lines in 5 files
+- BRANCH COVERAGE: 97.50% -- 39/40 branches in 5 files
+- 46.30% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 24 project files since the last release:
   - configuration (1)
   - dependencies (9)
@@ -38,17 +55,11 @@ Please file a bug if you notice a violation of semantic versioning.
   characters by removing duplicate sections, a hardcoded local path, and
   IDE-specific tool names.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.25] - 2026-11-27
 
@@ -478,7 +489,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-initial - Initial templating by kettle-jem.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.25...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.26...HEAD
+[0.1.26]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.25...v0.1.26
+[0.1.26t]: https://github.com/kettle-dev/kettle-ndjson/releases/tag/v0.1.26
 [0.1.25]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.24...v0.1.25
 [0.1.25t]: https://github.com/kettle-dev/kettle-ndjson/releases/tag/v0.1.25
 [0.1.24]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.23...v0.1.24
