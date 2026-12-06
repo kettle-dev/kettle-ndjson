@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 26 project files since the last release:
-  - dependencies (10)
-  - other (2)
-  - workflows (14)
-
-- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
-  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.29] - 2026-12-06
+
+- TAG: [v0.1.29][0.1.29t]
+- COVERAGE: 100.00% -- 149/149 lines in 5 files
+- BRANCH COVERAGE: 97.50% -- 39/40 branches in 5 files
+- 46.30% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 26 project files since the last release:
+  - dependencies (10)
+  - other (2)
+  - workflows (14)
+
+- kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
+  guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
 ## [0.1.28] - 2026-12-04
 
@@ -540,7 +549,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-initial - Initial templating by kettle-jem.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.28...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.29...HEAD
+[0.1.29]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.28...v0.1.29
+[0.1.29t]: https://github.com/kettle-dev/kettle-ndjson/releases/tag/v0.1.29
 [0.1.28]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.27...v0.1.28
 [0.1.28t]: https://github.com/kettle-dev/kettle-ndjson/releases/tag/v0.1.28
 [0.1.27]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.26...v0.1.27
