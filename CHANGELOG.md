@@ -22,22 +22,33 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 10 project files since the last release:
-  - dependencies (5)
-  - documentation (2)
-  - other (3)
-
 ### Deprecated
 
 ### Removed
 
 ### Fixed
 
+### Security
+
+## [0.1.32] - 2026-12-15
+
+- TAG: [v0.1.32][0.1.32t]
+- COVERAGE: 100.00% -- 149/149 lines in 5 files
+- BRANCH COVERAGE: 97.50% -- 39/40 branches in 5 files
+- 46.30% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 10 project files since the last release:
+  - dependencies (5)
+  - documentation (2)
+  - other (3)
+
+### Fixed
+
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [0.1.31] - 2026-12-13
 
@@ -626,7 +637,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - kettle-jem-template-initial - Initial templating by kettle-jem.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.31...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.32...HEAD
+[0.1.32]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.31...v0.1.32
+[0.1.32t]: https://github.com/kettle-dev/kettle-ndjson/releases/tag/v0.1.32
 [0.1.31]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.30...v0.1.31
 [0.1.31t]: https://github.com/kettle-dev/kettle-ndjson/releases/tag/v0.1.31
 [0.1.30]: https://github.com/kettle-dev/kettle-ndjson/compare/v0.1.29...v0.1.30
