@@ -1,4 +1,4 @@
 # frozen_string_literal: true
 
 # Loading the library, which every process that uses it pays once.
-duel_process "boot: require kettle/ndjson", :code => %(require "kettle/ndjson")
+duel_process "boot: require kettle/ndjson", code: %(require "kettle/ndjson")

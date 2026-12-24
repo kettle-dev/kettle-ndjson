@@ -10,6 +10,8 @@ template_state:
     kettle-jem/template:
     - ".structuredmerge/kettle-jem.yml"
     - Gemfile
+    - Gemfile.lock
+    - duel/boot_duel.rb
     - gemfiles/modular/changelog.gemfile
     - gemfiles/modular/coverage.gemfile
     - gemfiles/modular/debug.gemfile
@@ -756,7 +758,7 @@ files:
     recipe: template_source_application_duel_boot_duel_rb
     action: write
     dest_sha256: f5894ba3153d00b7240e712ec6afdc75ef03754be846952b50a2d98ab87212a3
-    input_fingerprint: d245483505abb6cde18d14fa418ddc2efa425ef60c7e4d95a8ff3180d4337919
+    input_fingerprint: a806f2d1d4210bbefc1d8c85ffa9d49294e65e235e8a389df4525814577f6b80
     template_sources:
     - duel/boot_duel.rb.example
   gemfiles/modular/benchmark/r4/v0.5.gemfile:
